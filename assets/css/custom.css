@@ -350,7 +350,7 @@ a:hover {
 .pm-card {
   background-color: #ffffff;
   border: 1px solid #e2e8f0;
-  border-radius: 16px;
+  border-radius: 16px;   /*rounded corners */
   padding: 25px 30px;
   margin-bottom: 25px;
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
@@ -386,7 +386,7 @@ a:hover {
   border-right: 1px solid #e2e8f0;
 }
 
-.pm-profile > i {
+.pm-profile > i {    /* ">" = only an icon that is a DIRECT child */
   width: 60px;
   height: 60px;
   border-radius: 50%;
@@ -453,20 +453,20 @@ a:hover {
 .pm-bar {
   height: 14px;
   background-color: #e2e8f0;
-  border-radius: 20px;
-  overflow: hidden;
+  border-radius: 20px; 
+  overflow: hidden;      /* cut off anything that sticks out */
 }
 
 /* Teal fill = the COMPLETED part (its width is set in the HTML) */
 .pm-bar-fill {
-  height: 100%;
-  background: linear-gradient(90deg, #14b8a6, #0f766e);
+  height: 100%;      /* = 100% of the PARENT's height = 14px */
+  background: linear-gradient(90deg, #14b8a6, #0f766e); /*a smooth colour change. 90deg = direction left → right */
   border-radius: 20px;
 }
 
 /* ---------- Part 3: statistics (Flexbox) ---------- */
 .pm-stats {
-  display: flex;
+  display: flex;    /* title + 3 stats in a row */
   align-items: center;
   gap: 30px;
 }
@@ -551,7 +551,7 @@ a:hover {
   padding: 15px 18px;
   margin-bottom: 12px;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
-  transition: transform 0.2s, box-shadow 0.2s;
+  
 }
 
 .pm-skill-card:hover {
@@ -631,8 +631,8 @@ a:hover {
   .pm-overview-top,
   .pm-info-boxes,
   .pm-stats {
-    flex-direction: column;
-    align-items: stretch;
+    flex-direction: column;  /*Changes those containers from horizontal rows  into vertical columns*/
+    align-items: stretch;   /*stretch across the full 100% width of the container*/
   }
 
   .pm-profile,
@@ -648,20 +648,20 @@ a:hover {
 
 /* LW10 – COMPLEMENTARY 1: animated gradient in Services*/
 section.services {
-  background: linear-gradient(-45deg, #99f6e4, #bfdbfe, #ccfbf1, #a5f3fc);
+  background: linear-gradient(-45deg, #99f6e4, #bfdbfe, #ccfbf1, #a5f3fc);  /*tarting at the bottom-right corner and ending at the top-left corner */
   background-size: 400% 400%;
   animation: servicesGradient 10s ease infinite;
 }
 
 /* Moves the big gradient left and right */
 @keyframes servicesGradient {
-  0% {
-    background-position: 0% 50%;
+  0% {         /*start 0 seconds far left */
+    background-position: 0% 50%;  
   }
-  50% {
+  50% {        /*halfway 5 seconds far right */
     background-position: 100% 50%;
   }
-  100% {
+  100% {       /*end 10 seconds far left again */
     background-position: 0% 50%;
   }
 }
@@ -679,15 +679,15 @@ section.about {
 
 /* Invisible layer that covers the section and holds the shapes */
 .about-shapes {
-  position: absolute;
-  inset: 0;
-  z-index: 0;
-  pointer-events: none;
+  position: absolute;  /* positioned relative to the nearest ancestor with position: relative (the About section) */
+  top: 0; right: 0; bottom: 0; left: 0;
+  z-index: 0;   /* stays behind your main text and buttons */
+  pointer-events: none;   /* mouse clicks go through it */
 }
 
 .shape {
   position: absolute;
-  display: block;
+  display: block;  /*Ensures the element behaves as a solid box with controllable dimensions */
   opacity: 0.6;
 }
 
@@ -702,17 +702,7 @@ section.about {
   animation: floatShape 5s ease-in-out infinite;
 }
 
-/* Shape 2: triangle (made with borders) */
-.shape-triangle {
-  width: 0;
-  height: 0;
-  border-left: 45px solid transparent;
-  border-right: 45px solid transparent;
-  border-bottom: 78px solid #38bdf8;
-  top: 40px;
-  right: 6%;
-  animation: rotateShape 10s linear infinite;
-}
+
 
 /* Shape 3: square turned into a diamond */
 .shape-square {
@@ -734,14 +724,6 @@ section.about {
   }
 }
 
-@keyframes rotateShape { /* rotates the triangle shape */
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
 
 @keyframes pulseShape { /* scales the diamond shape up and down */
   0%, 100% {
