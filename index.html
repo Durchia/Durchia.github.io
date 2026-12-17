@@ -272,7 +272,7 @@
           <!-- ===== PART 2: XP progress bar ===== -->
           <div class="pm-xp-progress">
             <div class="pm-xp-text">
-              <strong>Progress to Level 4</strong>
+              <strong id="xp-title">Progress to Level 4</strong>
               <span id="xp-text">200 / 300 XP (67%)</span>
             </div>
             <div class="pm-bar">
@@ -321,80 +321,27 @@
           <div class="pm-column pm-planned">
             <div class="pm-column-header">
               <h4><i class="bi bi-calendar3"></i> Planned</h4>
-              <span class="pm-count">2 skills</span>
+              <span class="pm-count" id="count-planned">0 skills</span>
             </div>
-
-            <div class="pm-skill-card">
-              <h5>Apache Airflow</h5>
-              <div class="pm-card-bottom">
-                <span class="pm-status">Planned</span>
-                <span class="pm-xp">60 XP</span>
-              </div>
-            </div>
-
-            <div class="pm-skill-card">
-              <h5>Docker</h5>
-              <div class="pm-card-bottom">
-                <span class="pm-status">Planned</span>
-                <span class="pm-xp">50 XP</span>
-              </div>
-            </div>
+            <div class="pm-cards" id="cards-planned"></div>
           </div>
 
           <!-- Column 2: In Progress -->
           <div class="pm-column pm-in-progress">
             <div class="pm-column-header">
               <h4><i class="bi bi-arrow-repeat"></i> In Progress</h4>
-              <span class="pm-count">2 skills</span>
+              <span class="pm-count" id="count-in-progress">0 skills</span>
             </div>
-
-            <div class="pm-skill-card">
-              <h5>Apache Spark</h5>
-              <div class="pm-card-bottom">
-                <span class="pm-status">In Progress</span>
-                <span class="pm-xp">70 XP</span>
-              </div>
-            </div>
-
-            <div class="pm-skill-card">
-              <h5>Data Warehousing</h5>
-              <div class="pm-card-bottom">
-                <span class="pm-status">In Progress</span>
-                <span class="pm-xp">55 XP</span>
-              </div>
-            </div>
+            <div class="pm-cards" id="cards-in-progress"></div>
           </div>
 
           <!-- Column 3: Completed -->
           <div class="pm-column pm-completed">
             <div class="pm-column-header">
               <h4><i class="bi bi-check-circle"></i> Completed</h4>
-              <span class="pm-count">3 skills</span>
+              <span class="pm-count" id="count-completed">0 skills</span>
             </div>
-
-            <div class="pm-skill-card">
-              <h5>SQL</h5>
-              <div class="pm-card-bottom">
-                <span class="pm-status">Completed</span>
-                <span class="pm-xp">80 XP</span>
-              </div>
-            </div>
-
-            <div class="pm-skill-card">
-              <h5>Python</h5>
-              <div class="pm-card-bottom">
-                <span class="pm-status">Completed</span>
-                <span class="pm-xp">75 XP</span>
-              </div>
-            </div>
-
-            <div class="pm-skill-card">
-              <h5>MATLAB</h5>
-              <div class="pm-card-bottom">
-                <span class="pm-status">Completed</span>
-                <span class="pm-xp">45 XP</span>
-              </div>
-            </div>
+            <div class="pm-cards" id="cards-completed"></div>
           </div>
 
         </div><!-- End PART 4 -->

@@ -834,3 +834,35 @@ section.about {
 .contact .php-email-form .clear-btn:hover {
   background-color: #f0fdfa;              /* light teal fill on hover */
 }
+
+/* =========================================================
+   LW12 – status dropdown on each card
+   ========================================================= */
+.pm-cards {
+  min-height: 60px;                 /* an empty column keeps some height */
+}
+
+.pm-status-select {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 8px;
+  border: 1px solid #cbd5e1;
+  border-radius: 20px;              /* pill shape, like the old status badge */
+  cursor: pointer;                  /* hand cursor = "you can click this" */
+}
+
+.pm-status-select:focus {
+  outline: none;
+  border-color: var(--accent-color);                 /* teal border while open */
+  box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.15);    /* same focus ring as the form */
+}
+
+/* Dropdown colour follows the column (same colours as the LW10 badges) */
+.pm-planned .pm-status-select     { background-color: #e2e8f0; color: #475569; }
+.pm-in-progress .pm-status-select { background-color: #e0f2fe; color: #0369a1; }
+.pm-completed .pm-status-select   { background-color: #dcfce7; color: #15803d; }
+
+/* The XP bar slides smoothly when its width changes */
+.pm-bar-fill {
+  transition: width 0.4s ease;
+}
